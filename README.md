@@ -22,7 +22,7 @@ Total: **2,174** lines of code across **24** files in the top 5 languages.
 | Yaml | 651 | 0 | 207 | 1 |
 | Json | 112 | 0 | 0 | 4 |
 | Html | 38 | 1 | 7 | 2 |
-| Markdown | 0 | 158 | 69 | 1 |
+| Markdown | 0 | 160 | 70 | 1 |
 
 ## Source
 
@@ -32,26 +32,26 @@ Total: **2,174** lines of code across **24** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.0.0-beta.15` (2026-03-23)
-- **Last commit**: 2026-03-23
+- **Last commit**: 2026-12-17
 
 ## Popularity
 
-- **Stars**: 75,752 · **Forks**: 7,247 · **Open issues**: 1,196 · **Contributors**: 80
+- **Stars**: 75,749 · **Forks**: 7,247 · **Open issues**: 1,195 · **Contributors**: 80
 
 ## Totals (cumulative)
 
-- **Releases**: 49 · **Merged PRs**: 171 · **Open PRs**: 111 · **Closed issues**: 576 · **Open issues**: 620 · **Commits**: 1042
+- **Releases**: 49 · **Merged PRs**: 172 · **Open PRs**: 111 · **Closed issues**: 576 · **Open issues**: 619 · **Commits**: 1043
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 0 | 8 | 0 | 2 | 0 |
-| last60d | 2026-10-17 | 0 | 0 | 9 | 0 | 3 | 0 |
-| 90d | 2026-09-17 | 0 | 0 | 11 | 0 | 3 | 0 |
-| last180d | 2026-06-19 | 0 | 0 | 14 | 2 | 5 | 0 |
-| 360d | 2025-12-21 | 11 | 48 | 27 | 11 | 12 | 47 |
-| last720d | 2024-12-26 | 11 | 50 | 33 | 22 | 20 | 67 |
+| 30d | 2026-11-17 | 0 | 1 | 8 | 0 | 2 | 1 |
+| last60d | 2026-10-18 | 0 | 1 | 9 | 0 | 3 | 1 |
+| 90d | 2026-09-18 | 0 | 1 | 11 | 0 | 3 | 1 |
+| last180d | 2026-06-20 | 0 | 1 | 14 | 2 | 4 | 1 |
+| 360d | 2025-12-22 | 11 | 49 | 27 | 11 | 11 | 48 |
+| last720d | 2024-12-27 | 11 | 51 | 33 | 22 | 19 | 68 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for json-server lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T15:01:33Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T06:55:40Z._
