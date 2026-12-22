@@ -24,6 +24,16 @@ Total: **2,174** lines of code across **24** files in the top 5 languages.
 | Html | 38 | 1 | 7 | 2 |
 | Markdown | 0 | 160 | 70 | 1 |
 
+## OpenSSF Scorecard
+
+Overall score: **3.6 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (1/10) — Found 2/18 approved changesets -- score normalized to 1
+- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+
 ## Source
 
 - **Upstream**: <https://github.com/typicode/json-server>
@@ -36,7 +46,7 @@ Total: **2,174** lines of code across **24** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 75,753 · **Forks**: 7,250 · **Open issues**: 1,195 · **Contributors**: 80
+- **Stars**: 75,751 · **Forks**: 7,252 · **Open issues**: 1,195 · **Contributors**: 80
 
 ## Totals (cumulative)
 
@@ -46,12 +56,12 @@ Total: **2,174** lines of code across **24** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 1 | 9 | 0 | 1 | 1 |
-| last60d | 2026-10-22 | 0 | 1 | 9 | 0 | 2 | 1 |
-| 90d | 2026-09-22 | 0 | 1 | 12 | 0 | 3 | 1 |
-| last180d | 2026-06-24 | 0 | 1 | 14 | 2 | 4 | 1 |
-| 360d | 2025-12-26 | 11 | 49 | 28 | 11 | 11 | 48 |
-| last720d | 2024-12-31 | 11 | 51 | 34 | 22 | 19 | 68 |
+| 30d | 2026-11-22 | 0 | 1 | 9 | 0 | 1 | 1 |
+| last60d | 2026-10-23 | 0 | 1 | 9 | 0 | 2 | 1 |
+| 90d | 2026-09-23 | 0 | 1 | 12 | 0 | 3 | 1 |
+| last180d | 2026-06-25 | 0 | 1 | 14 | 2 | 4 | 1 |
+| 360d | 2025-12-27 | 11 | 49 | 28 | 11 | 11 | 48 |
+| last720d | 2025-01-01 | 11 | 51 | 34 | 22 | 19 | 68 |
 
 ## Improve this data
 
@@ -62,4 +72,4 @@ Install metadata for json-server lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:16:22Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:45:30Z._
