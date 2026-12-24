@@ -46,22 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 75,750 · **Forks**: 7,250 · **Open issues**: 1,195 · **Contributors**: 80
+- **Stars**: 75,749 · **Forks**: 7,245 · **Open issues**: 1,195 · **Contributors**: 80
 
 ## Totals (cumulative)
 
-- **Releases**: 49 · **Merged PRs**: 172 · **Open PRs**: 114 · **Closed issues**: 576 · **Open issues**: 619 · **Commits**: 1043
+- **Releases**: 49 · **Merged PRs**: 172 · **Open PRs**: 112 · **Closed issues**: 576 · **Open issues**: 619 · **Commits**: 1043
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 1 | 10 | 0 | 1 | 1 |
-| last60d | 2026-10-24 | 0 | 1 | 11 | 0 | 2 | 1 |
-| 90d | 2026-09-24 | 0 | 1 | 14 | 0 | 3 | 1 |
-| last180d | 2026-06-26 | 0 | 1 | 16 | 2 | 4 | 1 |
-| 360d | 2025-12-28 | 11 | 49 | 30 | 11 | 11 | 48 |
-| last720d | 2025-01-02 | 11 | 51 | 36 | 22 | 19 | 68 |
+| 30d | 2026-11-24 | 0 | 1 | 6 | 0 | 1 | 1 |
+| last60d | 2026-10-25 | 0 | 1 | 9 | 0 | 2 | 1 |
+| 90d | 2026-09-25 | 0 | 1 | 12 | 0 | 3 | 1 |
+| last180d | 2026-06-27 | 0 | 1 | 14 | 2 | 4 | 1 |
+| 360d | 2025-12-29 | 11 | 49 | 28 | 11 | 11 | 48 |
+| last720d | 2025-01-03 | 11 | 51 | 34 | 22 | 19 | 68 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for json-server lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:47:58Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T07:01:08Z._
